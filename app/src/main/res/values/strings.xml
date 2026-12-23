@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">NeuroBrief</string>
+    <string name="nav_flip">Briefing</string>
+    <string name="nav_topics">Topics</string>
+    <string name="nav_saved">Library</string>
+    <string name="masthead_title">NEUROBRIEF</string>
+    <string name="filter_for_you">For You</string>
+    <string name="action_refresh">Refresh news</string>
+    <string name="action_flip_prev">Previous briefing</string>
+    <string name="action_flip_next">Next briefing</string>
+    <string name="action_bookmark">Bookmark story</string>
+    <string name="action_remove_bookmark">Remove bookmark</string>
+    <string name="action_share">Share story</string>
+    <string name="action_open_original">Open in browser</string>
+    <string name="action_close">Close</string>
+    <string name="action_reader_mode">Toggle Reader Mode</string>
+    <string name="topics_header_title">Curate Your Briefing</string>
+    <string name="topics_header_subtitle">Choose editorial beats and add custom keywords. NeuroBrief scrapes live sources every hour and removes duplicates automatically.</string>
+    <string name="custom_keyword_placeholder">Add keyword (e.g. Robotics, F1, Nvidia)</string>
+    <string name="custom_keyword_add">Add</string>
+    <string name="saved_header_title">Briefing Library</string>
+    <string name="hourly_sync_title">Hourly Auto-Refresh</string>
+    <string name="hourly_sync_subtitle">Automatically scrapes selected feeds &amp; keywords every 60 minutes</string>
+    <string name="theme_toggle_title">Editorial Appearance</string>
+    <string name="empty_saved_title">No saved briefings yet</string>
+    <string name="empty_saved_body">Bookmark any story while browsing your edition to revisit it anytime.</string>
+    <string name="empty_feed_title">Assembling your live briefing</string>
+    <string name="empty_feed_body">Tap Refresh to scrape the latest headlines across your chosen topics and keywords.</string>
+</resources>

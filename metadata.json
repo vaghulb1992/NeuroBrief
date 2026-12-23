@@ -1,0 +1,6 @@
+{
+  "name": "NeuroBrief",
+  "description": "An editorial news briefing app that scrapes live global stories by topic and custom keywords, removes duplicates automatically, and refreshes every hour.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
